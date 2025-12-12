@@ -1,0 +1,40 @@
+body {
+    font-family: 'Arial', sans-serif;background-color :#da3019;
+    color:  #c9d1d9;
+}
+h1 {
+    color: #58A6FF;
+}
+/* Attribute Selector*/
+a {
+    color: #8B949E;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #1F6FEB;
+}
+
+/* Child Selector */
+ul > li {
+    font-weight: bold;
+}
+
+/* Hover Pseudo-class */
+ul li:hover {
+    color: #4F8CC9;
+}
+/* :nth-child(n)  Pseudo-class */
+ul li:nth-child(3) {
+    background-color: #101f35;
+}
+
+a::after {
+    content: "🎮";
+}
+
+/* ::first-letter  Pseudo-element */
+p::first-letter {
+    font-size: 200%;
+    color: #0a06f8;
+}
